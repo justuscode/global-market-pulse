@@ -1,0 +1,8 @@
+# Ignore the data and visuals
+data/
+visuals/
+database/
+__pycache__/
+
+# Ignore OS files
+.DS_Store
